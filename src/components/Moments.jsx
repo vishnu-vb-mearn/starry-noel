@@ -41,7 +41,7 @@ const Moments = () => {
       ref={momentsRef}
       className="relative bg-[#031B16] py-28 px-6 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="w-full max-w-7xl mx-auto">
 
         {/* Heading */}
         <div className="moments-heading text-center mb-16">

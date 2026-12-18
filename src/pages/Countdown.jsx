@@ -86,7 +86,7 @@ const Countdown = () => {
       {/* Background glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-[#D6B76C]/10 rounded-full blur-3xl" />
 
-      <div className="relative max-w-5xl mx-auto text-center">
+      <div className="relative w-full max-w-7xl mx-auto text-center">
 
         {/* Heading */}
         <div className="countdown-content">

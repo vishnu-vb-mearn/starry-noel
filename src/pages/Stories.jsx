@@ -70,7 +70,7 @@ const Stories = () => {
       {/* Background decoration */}
       <div className="absolute -right-32 top-20 h-80 w-80 rounded-full bg-[#D6B76C]/10 blur-3xl"></div>
 
-      <div className="relative mx-auto max-w-6xl">
+      <div className="relative mx-auto max-w-7xl">
 
         {/* Heading */}
         <div className="stories-heading mb-16 text-center">
