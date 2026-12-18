@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+* {
+  margin: 10;
+  padding: 3;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #031b16;
+  color: #ffffff;
+  overflow-x: hidden;
+}
